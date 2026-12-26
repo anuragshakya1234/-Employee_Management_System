@@ -1,0 +1,17 @@
+{
+  "name": "git-employee-management-system",
+  "version": "1.0.0",
+  "description": "Employee Management System built for AI Certification Hub Git & GitHub version control submission",
+  "main": "src/employeeManager.js",
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test src/employeeManager.test.js"
+  },
+  "keywords": [
+    "git",
+    "github",
+    "employee-management",
+    "ai-certification-hub"
+  ],
+  "license": "MIT"
+}
